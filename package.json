@@ -1,0 +1,17 @@
+{
+  "name": "launch-kit",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "supabase --version && api-anything --version",
+    "research": "python3 research.py"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "api-anything": "0.7.0",
+    "supabase": "3.6.0"
+  }
+}

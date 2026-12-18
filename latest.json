@@ -1,0 +1,22 @@
+[
+  {
+    "title": "Supabase (YC S20) \u2013 An open source Firebase alternative",
+    "url": "https://supabase.io/"
+  },
+  {
+    "title": "Supabase MCP can leak your entire SQL database",
+    "url": "https://www.generalanalysis.com/blog/supabase-mcp-blog"
+  },
+  {
+    "title": "Supabase Storage now supports the S3 protocol",
+    "url": "https://supabase.com/blog/s3-compatible-storage"
+  },
+  {
+    "title": "Migrating from Supabase",
+    "url": "https://blog.val.town/blog/migrating-from-supabase"
+  },
+  {
+    "title": "Supabase \u2013 Realtime: Multiplayer Edition",
+    "url": "https://supabase.com/blog/supabase-realtime-multiplayer-general-availability"
+  }
+]
